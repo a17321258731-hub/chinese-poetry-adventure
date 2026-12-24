@@ -1,0 +1,12 @@
+.*
+!.gitignore
+!.nojekyll
+!.github/
+node_modules/
+*.json
+*.zip
+*.log
+*.bak
+*.pem
+*.key
+Thumbs.db
